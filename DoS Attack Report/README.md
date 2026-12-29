@@ -1,4 +1,3 @@
-[DoS Attack Report - TCP Port 80 (HTTPS) 40724d6c918b802d880deca24e327184.md](https://github.com/user-attachments/files/36973978/DoS.Attack.Report.-.TCP.Port.80.HTTPS.40724d6c918b802d880deca24e327184.md)
 # DoS Attack Report - TCP Port 80 (HTTPS)
 
 ## **Objective:**
